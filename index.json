@@ -1,5 +1,5 @@
 {
-  "patch": "16.23",
+  "patch": "16.24",
   "champions": {
     "Aatrox": {
       "skins": {
@@ -2782,6 +2782,9 @@
           "105": "Master",
           "106": "Grandmaster",
           "107": "Challenger"
+        },
+        "22": {
+          "109": "Aureate"
         }
       },
       "forms": {}
@@ -3561,7 +3564,8 @@
           "11": "Amethyst",
           "12": "Obsidian",
           "13": "Ruby",
-          "44": "Unflinching Zeal"
+          "44": "Unflinching Zeal",
+          "73": "Cloudmist"
         },
         "4": {
           "14": "Golden"
@@ -3708,7 +3712,8 @@
           "9": "Peridot",
           "10": "Sapphire",
           "11": "Rose Quartz",
-          "12": "Aquamarine"
+          "12": "Aquamarine",
+          "74": "Windborn"
         },
         "13": {
           "14": "Ruby",
@@ -5294,7 +5299,7 @@
         "1": "Deadly Kennen",
         "2": "Swamp Master Kennen",
         "3": "Karate Kennen",
-        "4": "Kennen M.D",
+        "4": "Kennen M.D.",
         "5": "Arctic Ops Kennen",
         "6": "Blood Moon Kennen",
         "7": "Super Kennen",
@@ -6930,11 +6935,21 @@
         "4": "Underworld Wukong",
         "5": "Radiant Wukong",
         "6": "Lancer Stratus Wukong",
+        "7": "Battle Academia Wukong",
         "16": "Elderwood Wukong",
-        "26": "Mecha Kingdoms Wukong",
-        "7": "Battle Academia Wukong"
+        "26": "Mecha Kingdoms Wukong"
       },
       "chromas": {
+        "7": {
+          "8": "Ruby",
+          "9": "Rose Quartz",
+          "10": "Catseye",
+          "11": "Sapphire",
+          "12": "Emerald",
+          "13": "Pearl",
+          "14": "Meteorite",
+          "15": "Obsidian"
+        },
         "16": {
           "17": "Ruby",
           "18": "Citrine",
@@ -6960,16 +6975,6 @@
           "34": "Pearl",
           "35": "Obsidian",
           "36": "Catseye"
-        },
-        "7": {
-          "8": "Ruby",
-          "9": "Rose Quartz",
-          "10": "Catseye",
-          "11": "Sapphire",
-          "12": "Emerald",
-          "13": "Pearl",
-          "14": "Meteorite",
-          "15": "Obsidian"
         }
       },
       "forms": {}
@@ -7262,7 +7267,8 @@
         "42": "Prestige Space Groove Nami",
         "51": "Coven Nami",
         "58": "Mythmaker Nami",
-        "68": "Sunken Shadows Nami"
+        "68": "Sunken Shadows Nami",
+        "69": "Winter Wonder Nami"
       },
       "chromas": {
         "1": {
@@ -7333,6 +7339,16 @@
           "64": "Catseye",
           "65": "Obsidian",
           "66": "Pearl"
+        },
+        "69": {
+          "70": "Ruby",
+          "71": "Catseye",
+          "72": "Amethyst",
+          "73": "Emerald",
+          "74": "Turquoise",
+          "75": "Rose Quartz",
+          "76": "Pearl",
+          "77": "Obsidian"
         }
       },
       "forms": {}
@@ -8848,7 +8864,8 @@
         "44": "Battle Bunny Prime Riven",
         "45": "Prestige Valiant Sword Riven (2022)",
         "55": "Broken Covenant Riven",
-        "63": "Primal Ambush Riven"
+        "63": "Primal Ambush Riven",
+        "73": "Victorious Riven"
       },
       "chromas": {
         "3": {
@@ -8927,6 +8944,17 @@
           "69": "Amethyst",
           "70": "Turquoise",
           "71": "Obsidian"
+        },
+        "73": {
+          "74": "Bronze",
+          "75": "Silver",
+          "76": "Gold",
+          "77": "Platinum",
+          "78": "Emerald",
+          "79": "Diamond",
+          "80": "Master",
+          "81": "Grandmaster",
+          "82": "Challenger"
         }
       },
       "forms": {}
@@ -10028,6 +10056,7 @@
         "3": "Silent Night Sona",
         "4": "Guqin Sona",
         "5": "Arcade Sona",
+        "6": "DJ Sona",
         "7": "Sweetheart Sona",
         "9": "Odyssey Sona",
         "17": "PsyOps Sona",
@@ -10038,7 +10067,6 @@
         "56": "Victorious Sona",
         "66": "Spirit Blossom Springs Sona",
         "75": "Prestige Requiem Sona",
-        "6": "DJ Sona",
         "77": "DJ Sona Ultimate Remix"
       },
       "chromas": {
@@ -10124,6 +10152,11 @@
         }
       },
       "forms": {
+        "77": {
+          "986": "Yellow",
+          "987": "Pink",
+          "988": "Blue"
+        },
         "17": {
           "989": "Hunter - Form 2",
           "990": "Sapphire - Form 2",
@@ -10134,11 +10167,6 @@
           "995": "Obsidian - Form 2",
           "996": "Ruby - Form 2",
           "997": "Form 2"
-        },
-        "77": {
-          "986": "Yellow",
-          "987": "Pink",
-          "988": "Blue"
         },
         "6": {
           "998": "Stage 2",
@@ -10202,7 +10230,8 @@
           "40": "Turquoise",
           "41": "Pearl",
           "42": "Obsidian",
-          "43": "Tanzanite"
+          "43": "Tanzanite",
+          "72": "Halcyon"
         },
         "44": {
           "45": "Ruby",
@@ -11299,11 +11328,11 @@
         "1": "Giant Enemy Crabgot",
         "2": "Butcher Urgot",
         "3": "Battlecast Urgot",
+        "9": "High Noon Urgot",
+        "15": "Pajama Guardian Cosplay Urgot",
         "23": "Fright Night Urgot",
         "32": "Urgot the Clogfather",
-        "41": "Old God Urgot",
-        "9": "High Noon Urgot",
-        "15": "Pajama Guardian Cosplay Urgot"
+        "41": "Old God Urgot"
       },
       "chromas": {
         "3": {
@@ -11312,6 +11341,22 @@
           "6": "Pearl",
           "7": "Tanzanite",
           "8": "Obsidian"
+        },
+        "9": {
+          "10": "Tanzanite",
+          "11": "Turquoise",
+          "12": "Ruby",
+          "13": "Pearl",
+          "14": "Sapphire"
+        },
+        "15": {
+          "16": "Ruby",
+          "17": "Rose Quartz",
+          "18": "Emerald",
+          "19": "Catseye",
+          "20": "Pearl",
+          "21": "Amethyst",
+          "22": "Obsidian"
         },
         "23": {
           "24": "Ruby",
@@ -11342,22 +11387,6 @@
           "47": "Rose Quartz",
           "48": "Pearl",
           "49": "Obsidian"
-        },
-        "9": {
-          "10": "Tanzanite",
-          "11": "Turquoise",
-          "12": "Ruby",
-          "13": "Pearl",
-          "14": "Sapphire"
-        },
-        "15": {
-          "16": "Ruby",
-          "17": "Rose Quartz",
-          "18": "Emerald",
-          "19": "Catseye",
-          "20": "Pearl",
-          "21": "Amethyst",
-          "22": "Obsidian"
         }
       },
       "forms": {}
@@ -12022,7 +12051,8 @@
         "7": "Duality Dragon Volibear",
         "9": "Prestige Duality Dragon Volibear",
         "19": "Inkshadow Volibear",
-        "29": "Spirit Blossom Springs Volibear"
+        "29": "Spirit Blossom Springs Volibear",
+        "38": "Snow Day Volibear"
       },
       "chromas": {
         "7": {
@@ -12056,6 +12086,16 @@
           "35": "Pearl",
           "36": "Obsidian",
           "37": "Rose Quartz"
+        },
+        "38": {
+          "39": "Ruby",
+          "40": "Sapphire",
+          "41": "Citrine",
+          "42": "Tanzanite",
+          "43": "Rose Quartz",
+          "44": "Obsidian",
+          "45": "Pearl",
+          "46": "Emerald"
         }
       },
       "forms": {}
@@ -12641,7 +12681,8 @@
         "21": "Pentakill III: Lost Chapter Yorick",
         "30": "Spirit Blossom Yorick",
         "40": "Dark Star Yorick",
-        "50": "High Noon Yorick"
+        "50": "High Noon Yorick",
+        "59": "Santa Yorick"
       },
       "chromas": {
         "4": {
@@ -12704,6 +12745,16 @@
           "56": "Turquoise",
           "57": "Rose Quartz",
           "58": "Pearl"
+        },
+        "59": {
+          "60": "Ruby",
+          "61": "Sapphire",
+          "62": "Catseye",
+          "63": "Tanzanite",
+          "64": "Rose Quartz",
+          "65": "Obsidian",
+          "66": "Pearl",
+          "67": "Emerald"
         }
       },
       "forms": {}
